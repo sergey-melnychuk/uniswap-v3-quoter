@@ -1,0 +1,21 @@
+[package]
+name = "uniswap-quoter-rs"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+alloy = { version = "1.0.32", features = [
+    "providers",
+    "provider-http",
+    "sol-types",
+    "contract",
+    "rpc-types-eth",
+    "signers",
+    "reqwest",
+    "reqwest-rustls-tls"
+]}
+tokio = { version = "1.0", features = ["full"] }
+eyre = "0.6"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+dotenv = "0.15.0"
